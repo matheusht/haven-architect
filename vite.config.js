@@ -11,7 +11,6 @@ export default defineConfig({
                 contact: resolve(__dirname, 'contact.html'),
                 privacy: resolve(__dirname, 'privacy-policy.html'),
                 terms: resolve(__dirname, 'terms-and-conditions.html'),
-                '404': resolve(__dirname, '404.html'),
                 // Add nested pages if Vite doesn't pick them up automatically, 
                 // but for dev mode resolve() is mainly for build.
             },
